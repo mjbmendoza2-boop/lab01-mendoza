@@ -2,7 +2,7 @@
 
 **Name:** Justine Benedict Mendoza
 
-**Section:** YOUR SECTION
+**Section:** CIT 511-IT32S2
 
 **Course:** CIT 511 - Web Systems and Technologies 2
 
